@@ -1,9 +1,6 @@
 {
-// Configure your Run and Preview buttons here.
-
-
 // Preview button configuration
-  "preview": {
-        "Jupyter Notebook": "https://{{domain3000}}/"
-  }
+   "preview": {
+         "JupyterLab": "https://{{domain3000}}/"
+   }
 }
